@@ -1,4 +1,4 @@
-# Olá, eu sou o Alex Eduardo 👋
+# Olá, eu sou o Alex Eduardo
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Estudante%20em%20Evolu%C3%A7%C3%A3o-brightgreen" alt="Status">
